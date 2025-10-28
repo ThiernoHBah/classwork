@@ -1,0 +1,15 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 2fr);
+  grid-template-rows: 100px 100px;
+  gap: 5px;
+  background-color: lightgray;
+}
+
+.item {
+background-color: teal;
+color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+}
